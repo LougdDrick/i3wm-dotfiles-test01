@@ -1,0 +1,51 @@
+[window]
+# Transparencia suave (0.0 es invisible, 1.0 es sólido)
+opacity = 0.80
+blur = false # xcompmgr no soporta blur, así que lo dejamos en false
+
+[window.padding]
+x = 12
+y = 12
+
+[font]
+size = 11.0
+
+[font.normal]
+family = "MesloLGS NF"
+style = "Regular"
+
+[font.bold]
+family = "MesloLGS NF"
+style = "Bold"
+
+[font.italic]
+family = "MesloLGS NF"
+style = "Italic"
+
+[colors.primary]
+background = "#0d0d0d" # Negro casi total (Takemi's outfit)
+foreground = "#e0e0e0" # Blanco hueso (Bata médica)
+
+[colors.cursor]
+text = "#0d0d0d"
+cursor = "#b71c1c" # Cursor rojo sangre
+
+[colors.normal]
+black = "#101010"
+red = "#b71c1c"     # Rojo Shujin
+green = "#50fa7b"
+yellow = "#f1fa8c"
+blue = "#00bcd4"    # Cian (Medical logo)
+magenta = "#ff79c6"
+cyan = "#8be9fd"
+white = "#bfbfbf"
+
+[colors.bright]
+black = "#4d4d4d"
+red = "#ff1744"     # Rojo vibrante para alertas
+green = "#5af78e"
+yellow = "#f4f99d"
+blue = "#26c6da"
+magenta = "#ff92d0"
+cyan = "#9aedfe"
+white = "#e6e6e6"
